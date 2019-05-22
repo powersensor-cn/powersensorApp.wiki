@@ -1,5 +1,5 @@
 ## Getting Started
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Getting Started with Powersensor](https://github.com/powersensor-cn/powersensorApp/wiki/Get-start-with-PowerSensor-1.0)
 * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
